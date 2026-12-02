@@ -1,10 +1,10 @@
 {
- "version": "1.0.32",
- "notes": "상점 구매 버튼 개선, 테스트 모드, 바뀐 파일만 받는 업데이트",
+ "version": "1.0.33",
+ "notes": "월드 4 물의 도시 · 월드 5 과자섬 새 지도 (60칸, 곤돌라·초코 미끄럼틀), 금화 더미 12단계, 코인·가격 조정, 화면 배율 고정 준비",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.32.json",
- "files": 4736,
- "newFiles": 4728,
- "newMB": 164.5,
- "date": "2026-12-02T17:45:48.473Z"
+ "manifest": "m/1.0.33.json",
+ "files": 4746,
+ "newFiles": 14,
+ "newMB": 4.4,
+ "date": "2026-12-02T19:59:38.286Z"
 }
