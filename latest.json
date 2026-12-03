@@ -1,10 +1,10 @@
 {
- "version": "1.0.36",
- "notes": "강물 흐름 정리: 흘러가는 쪽에서만 폭포, 시작되는 곳에 샘·물 펌프·수문·초콜릿 분수 (월드 1~5)",
+ "version": "1.0.37",
+ "notes": "스키장: 방향 바로잡기, 리프트 볼거리(낱말판·산타 썰매·눈사람·트리·스키어), 다 타면 눈 터널로 마을에 돌아옴, 글자 깃문 넓게+화살표, 카메라 위에서, 안내 끊김 수정, F1 안내",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.36.json",
- "files": 4748,
- "newFiles": 3,
- "newMB": 3,
- "date": "2026-12-03T17:32:59.567Z"
+ "manifest": "m/1.0.37.json",
+ "files": 4751,
+ "newFiles": 6,
+ "newMB": 3.1,
+ "date": "2026-12-03T18:26:14.011Z"
 }
