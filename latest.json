@@ -1,10 +1,10 @@
 {
- "version": "1.0.33",
- "notes": "월드 4 물의 도시 · 월드 5 과자섬 새 지도 (60칸, 곤돌라·초코 미끄럼틀), 금화 더미 12단계, 코인·가격 조정, 화면 배율 고정 준비",
+ "version": "1.0.34",
+ "notes": "전체 지도 이동 확인 창, F1 음성 천천히(0.8)·잘림 수정, 주사위 숫자 아윤 목소리, 보스전 문제 중복 줄임, 엔딩 가볍게, Lv6 아래 자판 게임 없음",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.33.json",
+ "manifest": "m/1.0.34.json",
  "files": 4746,
- "newFiles": 14,
- "newMB": 4.4,
- "date": "2026-12-02T19:59:38.286Z"
+ "newFiles": 1527,
+ "newMB": 23.1,
+ "date": "2026-12-03T02:56:37.495Z"
 }
