@@ -1,10 +1,10 @@
 {
- "version": "1.0.39",
- "notes": "블록 글씨 다듬기(획 얇게·띄어쓰기 좁게·크기 107%) · 리포트 단어 칸 잘림 수정",
+ "version": "1.0.40",
+ "notes": "블록 글씨 다듬기 · 리포트 새 구성 · 학습하기 잠금 카드 · 로비 새 배치 · 소리 받아쓰기 개선 · 내 정보와 가방",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.39.json",
+ "manifest": "m/1.0.40.json",
  "files": 4754,
  "newFiles": 5,
- "newMB": 3.4,
- "date": "2026-12-04T13:07:27.267Z"
+ "newMB": 3.5,
+ "date": "2026-12-05T07:35:19.934Z"
 }
