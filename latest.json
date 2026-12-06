@@ -1,10 +1,10 @@
 {
- "version": "1.0.41",
- "notes": "리포트 '더 연습해요' 잘림 고침 · '푼 문제' 칸 글자 잘림 고침",
+ "version": "1.0.42",
+ "notes": "성장표 이름 · 단계별 권장 나이 · 독해 새 화면(그림책·그림일기·시험지)",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.41.json",
+ "manifest": "m/1.0.42.json",
  "files": 4754,
  "newFiles": 4,
  "newMB": 3.4,
- "date": "2026-12-06T01:59:29.947Z"
+ "date": "2026-12-06T11:10:48.285Z"
 }
