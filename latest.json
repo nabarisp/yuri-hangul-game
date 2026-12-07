@@ -1,10 +1,10 @@
 {
- "version": "1.0.43",
- "notes": "하늘 둥둥섬 새 지도(떠 있는 섬·열기구·하늘 궁전) · 그림책 문장 다듬기",
+ "version": "1.0.44",
+ "notes": "v1.0.44: 황금성 새 지도(80칸·광차·도개교 보스 등장), 학습하기에 낱말 카드·문장 만들기 추가, 낱말 카드 칭찬 음성 끊김 수정, 테스트 모드 기능 추가",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.43.json",
+ "manifest": "m/1.0.44.json",
  "files": 4754,
  "newFiles": 3,
  "newMB": 3.2,
- "date": "2026-12-06T23:19:08.024Z"
+ "date": "2026-12-07T02:29:48.125Z"
 }
