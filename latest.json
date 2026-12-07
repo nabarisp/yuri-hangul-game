@@ -1,10 +1,10 @@
 {
- "version": "1.0.46",
- "notes": "금화 많아지면 금괴·보석으로 (금액 줄 제자리), 듣고 쓰기 아이콘 연습장",
+ "version": "1.0.47",
+ "notes": "월드 사이 이동을 포탈로 (다리 대신)",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.46.json",
+ "manifest": "m/1.0.47.json",
  "files": 4758,
- "newFiles": 11,
- "newMB": 3.7,
- "date": "2026-12-07T16:27:39.561Z"
+ "newFiles": 3,
+ "newMB": 3.2,
+ "date": "2026-12-07T19:30:18.959Z"
 }
