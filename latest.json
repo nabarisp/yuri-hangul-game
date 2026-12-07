@@ -1,10 +1,10 @@
 {
- "version": "1.0.45",
- "notes": "스키·범퍼카 십자 조작판·손가락 안내, 범퍼카 경기장 4배·직접 조종, 낱말 카드 마이크 읽기, 학습하기 체력 없음·문장 만들기 보스 없이, Lv6~8 작은 자판, 보기 넘침 수정, 새 아이콘·마이크·탑승권",
+ "version": "1.0.46",
+ "notes": "금화 많아지면 금괴·보석으로 (금액 줄 제자리), 듣고 쓰기 아이콘 연습장",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.45.json",
+ "manifest": "m/1.0.46.json",
  "files": 4758,
  "newFiles": 11,
- "newMB": 4.1,
- "date": "2026-12-07T15:18:59.751Z"
+ "newMB": 3.7,
+ "date": "2026-12-07T16:27:39.561Z"
 }
