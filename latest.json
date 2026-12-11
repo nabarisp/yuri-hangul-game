@@ -1,10 +1,10 @@
 {
- "version": "1.0.49",
- "notes": "화면이 더 부드럽고 빨라졌어요 (그래픽 최적화)",
+ "version": "1.0.50",
+ "notes": "시험의 섬 시험지·문제 늘림, 받아쓰기 화면, 맵 동물·일꾼 움직임, 무료 에셋, 칸 아이콘",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.49.json",
- "files": 4758,
- "newFiles": 3,
- "newMB": 3.3,
- "date": "2026-12-08T18:44:53.434Z"
+ "manifest": "m/1.0.50.json",
+ "files": 4895,
+ "newFiles": 138,
+ "newMB": 12.7,
+ "date": "2026-12-11T12:33:21.438Z"
 }
