@@ -1,10 +1,10 @@
 {
- "version": "1.0.57",
- "notes": "상점 구매 확인 창",
+ "version": "1.0.58",
+ "notes": "v1.0.58: 마법 훈련소, 숨은 낱말 찾기·초성퀴즈 질문 글/음성, 광차 굴·탈것 원복",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.57.json",
- "files": 5037,
- "newFiles": 4,
- "newMB": 4,
- "date": "2026-12-13T15:56:54.598Z"
+ "manifest": "m/1.0.58.json",
+ "files": 5044,
+ "newFiles": 11,
+ "newMB": 4.2,
+ "date": "2026-12-14T09:04:24.367Z"
 }
