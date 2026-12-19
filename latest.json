@@ -1,10 +1,10 @@
 {
- "version": "1.0.59",
- "notes": "새싹 마을(유아 자모 놀이), 로비 메뉴 정리, 오프닝 누르면 넘어가기, 탈것 고침, 보스 동작, 상점 새 아이템",
+ "version": "1.0.60",
+ "notes": "로비 메뉴 통일, 질문 글 읽기, 새싹 마을 2차, 낱말·문장 정리, 녹음 버튼 개선",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.59.json",
- "files": 5589,
- "newFiles": 564,
- "newMB": 23.1,
- "date": "2026-12-18T13:25:26.151Z"
+ "manifest": "m/1.0.60.json",
+ "files": 5600,
+ "newFiles": 25,
+ "newMB": 3.9,
+ "date": "2026-12-19T06:37:13.955Z"
 }
