@@ -1,10 +1,10 @@
 {
- "version": "1.0.65",
- "notes": "물의 도시 다음에 수중도시가 열려요. 바닷속을 헤엄치며 한글 놀이로 바다를 맑게 해 주세요!",
+ "version": "1.0.66",
+ "notes": "수중도시: 바다가 다 맑아지면 숨은 열쇠 조각 3개를 찾아 궁전 문을 열고 다음 세상으로 나가요. 바다 안내말 녹음 추가",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.65.json",
- "files": 5872,
- "newFiles": 12,
- "newMB": 3.7,
- "date": "2026-12-23T12:18:22.408Z"
+ "manifest": "m/1.0.66.json",
+ "files": 5877,
+ "newFiles": 17,
+ "newMB": 3.9,
+ "date": "2026-12-23T13:17:06.585Z"
 }
