@@ -1,10 +1,10 @@
 {
- "version": "1.0.67",
- "notes": "맵 아홉 곳에 새 던전이 생겼어요! 맵에서 문제가 생긴 곳을 눌러 들어가 보세요. 새싹 마을은 X를 한 번만 눌러도 나가져요.",
+ "version": "1.0.68",
+ "notes": "따라 말하기에서 짧은 낱말도 잘 알아들어요 · 막히면 '몰라요' 단추 · 처음 시작할 때 테스트 설명 · 시작의 동산 던전 세 곳이 서로 달라졌어요",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.67.json",
- "files": 6034,
- "newFiles": 172,
- "newMB": 8,
- "date": "2026-12-24T12:36:53.785Z"
+ "manifest": "m/1.0.68.json",
+ "files": 6193,
+ "newFiles": 189,
+ "newMB": 9.5,
+ "date": "2026-12-24T16:32:48.527Z"
 }
