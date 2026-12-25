@@ -1,10 +1,10 @@
 {
- "version": "1.0.69",
- "notes": "시작의 동산 던전을 세 판에 걸쳐 황금 나무를 키우는 놀이로 바꿨어요. 한 판이 끝나면 나가는 길을 알려 줘요.",
+ "version": "1.0.70",
+ "notes": "새 낱말 183개와 새 그림 · 그 레벨 낱말을 다 맞히면 레벨이 올라요 · 맵마다 던전 세 판이 하나로 이어져요 · 말하기를 맞히면 저절로 닫혀요 · 던전 입구는 가까이 가면 켜져요",
  "sessionKey": "NxWHSwTafhQZn1FrKqjZRA==:U5DFxJhCt8tDvDWLR5t1ehDe6xXUynrfURVRqpFFGkPZ1C0nFwcKTZvX6lb8KqHZg84pc7vzgzkJBHYtv67fqFbq5OvcnE8N/ltoZRbeHfGWytWtN727cKMAxWgiCxteOqTbice0jh6rdEkAvy4PrTiMiUD33IIpdptiPQsMEQJB875PPbTrlfhzrF3YePvt5EQtfqgHuqIO4pEt3I5md6GJomYJdW6tDLWiNh21iYZ959/6ZufFqdM3FXob83eXG8I6Pv1JK8Mxvu9//lChATJa/XVShV1MtXxLzxIJiRWS8SP4xh73BmPLp7oqMe11v/mrkCcv4se/1XVpKu+WRg==",
- "manifest": "m/1.0.69.json",
- "files": 6211,
- "newFiles": 48,
- "newMB": 5.3,
- "date": "2026-12-24T18:48:54.939Z"
+ "manifest": "m/1.0.70.json",
+ "files": 6771,
+ "newFiles": 585,
+ "newMB": 15.4,
+ "date": "2026-12-25T10:36:09.995Z"
 }
